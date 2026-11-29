@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#2f8f6b"/>
+  <g transform="translate(0 -2)">
+    <path d="M256 96 L436 252 L384 252 L384 420 L128 420 L128 252 L76 252 Z" fill="#fff" stroke="#fff" stroke-width="24" stroke-linejoin="round"/>
+    <polyline points="180,332 234,384 334,276" fill="none" stroke="#2f8f6b" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
